@@ -1,0 +1,26 @@
+# Ignore virtual environment
+venv/
+ENV/
+env/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+
+# Ignore compiled / temporary
+*.swp
+*.swo
+*.bak
+*.tmp
